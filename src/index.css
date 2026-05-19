@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-bg: #EAE9E4;
+  --color-ink: #111111;
+  --color-accent: #3b82f6;
+  --color-panel: #DEDEDB;
+  --color-surface: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-bg text-ink overflow-hidden antialiased;
+  }
+}
+
+@layer components {
+  .mission-grid {
+    background-image: 
+      linear-gradient(rgba(17, 17, 17, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(17, 17, 17, 0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  .hud-label {
+    @apply font-mono text-[9px] uppercase tracking-[0.2em] opacity-40 font-bold;
+  }
+
+  .data-stat {
+    @apply font-mono text-xs font-black tracking-tighter;
+  }
+}

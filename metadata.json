@@ -1,0 +1,8 @@
+{
+  "name": "AI Thought X-Ray",
+  "description": "AIの思考プロセスを解剖・可視化し、トークン消費の無駄を削減するためのデバッグツール。AIに <thought>, <plan>, <action> タグの使用を強制し、それをストリーミングパースします。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
